@@ -1,30 +1,30 @@
 class Ocb < Formula
   desc "OpenTelemetry Collector Builder - assemble custom OTel Collector distributions"
   homepage "https://github.com/open-telemetry/opentelemetry-collector/tree/main/cmd/builder"
-  version "0.166.0"
+  version "0.167.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/cmd%2Fbuilder%2Fv#{version}/ocb_#{version}_darwin_arm64"
-      sha256 "b8a68488874d2ad0efb564972c5bf8117c7e0fd89583f181b6a02eb2f15aaf4f"
+      sha256 "7593e1d205e342a38c0851d03a934638c2d815f71d78260f29e7d2527d2417be"
     end
 
     on_intel do
       url "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/cmd%2Fbuilder%2Fv#{version}/ocb_#{version}_darwin_amd64"
-      sha256 "acae91c2e48462f7e05cd18634c325920c634154f5977204d78dbad0bcea697d"
+      sha256 "12baaa1b7a9eca2377640fd927cb4fec1033605cc199fc07b18d42bc7d10487a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/cmd%2Fbuilder%2Fv#{version}/ocb_#{version}_linux_arm64"
-      sha256 "d0744004b9799bb797b23ef14e4d112e375892e994f72f7f67a2b5b998969362"
+      sha256 "76b4db5b61ab2ad3ef2fda710b77635cdb4eae13082411f4e597f4cdffc94e5f"
     end
 
     on_intel do
       url "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/cmd%2Fbuilder%2Fv#{version}/ocb_#{version}_linux_amd64"
-      sha256 "3f36e7dd204fd2c541cf1ef67babbb75d40a7bb8236223596717d0a9bcf364b8"
+      sha256 "bb5e1b4156bc4224cbddfd03e9242ec537c92e18f537043f0d5d8884975ec637"
     end
   end
 
